@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "flatted": "^2.0.2",
+    "flatted": "^3.4.0",
     "mysql": "^2.18.1"
   }
 }
